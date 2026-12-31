@@ -1,0 +1,224 @@
+(footprint "ATX14F48000MHZF05T"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "1.65mm x 1.25mm x 0.8mm")
+	(tags "Crystal or Oscillator")
+	(property "Reference" "Y**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "eb27555b-d77b-45db-a551-a07d4efa8782")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "ATX14F48000MHZF05T"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b14fb4eb-46e3-4a29-a075-5cfddbbd8c6f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f5beb113-0145-43fe-87d3-16545027704d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "73f9e5b0-3691-427a-9411-57c277d162cd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.4 0.3)
+		(end -1.4 0.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1b5c3281-a10c-403e-8481-9d0c1e0f6a3d")
+	)
+	(fp_line
+		(start -1.4 0.4)
+		(end -1.4 0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bdee5223-e0a9-48c5-9729-a99b6c694636")
+	)
+	(fp_arc
+		(start -1.4 0.3)
+		(mid -1.35 0.35)
+		(end -1.4 0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6f0fcb25-3524-400f-803c-50ec6f15b6d5")
+	)
+	(fp_arc
+		(start -1.4 0.4)
+		(mid -1.45 0.35)
+		(end -1.4 0.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "378c7987-4ebc-4b91-9175-67f9487a887c")
+	)
+	(fp_line
+		(start -1.825 -1.625)
+		(end 1.825 -1.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f3d106d8-de4b-4636-b611-400e17761ac9")
+	)
+	(fp_line
+		(start -1.825 1.625)
+		(end -1.825 -1.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "db40966d-70ef-4113-9ef3-4428003b2252")
+	)
+	(fp_line
+		(start 1.825 -1.625)
+		(end 1.825 1.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9c9fd918-02ba-48d6-8848-0d4c4b032480")
+	)
+	(fp_line
+		(start 1.825 1.625)
+		(end -1.825 1.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0ad2f97e-a7d5-4f25-b3de-3fd70cd706a2")
+	)
+	(fp_line
+		(start -0.825 -0.625)
+		(end 0.825 -0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "74ad9fff-85c2-406b-af0f-93058605a664")
+	)
+	(fp_line
+		(start -0.825 0.625)
+		(end -0.825 -0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f270096c-52eb-4292-a5d7-13d19c3191e2")
+	)
+	(fp_line
+		(start 0.825 -0.625)
+		(end 0.825 0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0c9bc67b-0224-461f-ac82-6d60cfa28200")
+	)
+	(fp_line
+		(start 0.825 0.625)
+		(end -0.825 0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "43826f1f-f6cb-44e0-ba37-36d07345f3b7")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "c05763c6-8a3e-4bf4-b7e8-fb2416374fab")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.5 0.35 90)
+		(size 0.5 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2495e136-4ac0-4462-86a2-2313d2d16cff")
+	)
+	(pad "2" smd rect
+		(at 0.5 0.35 90)
+		(size 0.5 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "068f1b8d-f541-41da-94db-28ee3a9cc6fb")
+	)
+	(pad "3" smd rect
+		(at 0.5 -0.35 90)
+		(size 0.5 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d0d0ca5d-60ff-4753-b8c0-6f8efafbe55c")
+	)
+	(pad "4" smd rect
+		(at -0.5 -0.35 90)
+		(size 0.5 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c3881eb8-b66c-4e42-95f6-a31c91faea77")
+	)
+	(embedded_fonts no)
+	(model "ATX-14-F-48.000MHZ-F05-T.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

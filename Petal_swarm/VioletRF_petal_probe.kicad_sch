@@ -14390,7 +14390,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 250.4948 325.12 0)
 			(hide yes)
 			(show_name no)
@@ -14413,7 +14413,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 251.46 328.93 0)
+			(at 258.826 335.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16042,7 +16042,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 239.522 351.79 90)
 			(hide yes)
 			(show_name no)
@@ -16234,7 +16234,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 214.122 360.68 90)
 			(hide yes)
 			(show_name no)
@@ -16469,7 +16469,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 247.9548 345.44 0)
 			(hide yes)
 			(show_name no)
@@ -19173,7 +19173,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 169.2148 274.32 0)
 			(hide yes)
 			(show_name no)
@@ -20067,7 +20067,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 245.4148 325.12 0)
 			(hide yes)
 			(show_name no)
@@ -20543,7 +20543,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 222.758 360.68 90)
 			(hide yes)
 			(show_name no)
@@ -20556,7 +20556,6 @@
 		)
 		(property "Datasheet" ""
 			(at 220.98 360.68 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20655,7 +20654,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
 			(at 43.18 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -22038,7 +22037,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 130.5052 275.59 0)
 			(hide yes)
 			(show_name no)
@@ -22152,7 +22151,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 181.3052 334.01 0)
 			(hide yes)
 			(show_name no)
