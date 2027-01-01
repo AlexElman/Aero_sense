@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "RSF-869.000-2000-3030-TR-NS4") (type "KiCad") (uri "${KIPRJMOD}/symbols_footprints/RSF-869.000-2000-3030-TR-NS4.pretty") (options "") (descr ""))
+)
