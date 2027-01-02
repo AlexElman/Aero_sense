@@ -257,7 +257,7 @@
 		(uuid "c1e789c0-7bf5-478f-8866-23cd114cdd56")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/1amel/Downloads/Aero_sense/Library/3dmodels/SGP41-D-R4.step"
+	(model "${KIPRJMOD}/../Library/3dmodels/SGP41-D-R4.step"
 		(offset
 			(xyz 0 0 0)
 		)

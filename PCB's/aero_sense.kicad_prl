@@ -53,7 +53,7 @@
       "board_outline_area",
       "ly_points"
     ],
-    "visible_layers": "ffffffff_ffffffff_ffffffff_ffffffff",
+    "visible_layers": "ffffffff_ffffffff_ffffffff_ff7fffff",
     "zone_display_mode": 0
   },
   "git": {
@@ -94,12 +94,12 @@
     "col_widths": [
       222,
       207,
+      149,
+      120,
       137,
-      92,
+      152,
       137,
-      137,
-      137,
-      98,
+      126,
       137,
       137
     ],

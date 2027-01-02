@@ -892,7 +892,7 @@
 		(uuid "0320a6f6-1c9d-44ac-b8c7-e91c6d66f0e8")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/1amel/Downloads/Aero_sense/Library/3dmodels/10164228-0201A1RLF.step"
+	(model "${KIPRJMOD}/../Library/3dmodels/10164228-0201A1RLF.step"
 		(offset
 			(xyz 0 0 0)
 		)

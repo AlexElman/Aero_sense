@@ -521,7 +521,7 @@
 		(uuid "ff45eca9-b863-475a-ac0e-82de86a87f20")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/1amel/Downloads/Aero_sense/Library/3dmodels/SAM-M10Q--3DModel-STEP-510211.STEP"
+	(model "${KIPRJMOD}/../Library/3dmodels/SAM-M10Q--3DModel-STEP-510211.STEP"
 		(offset
 			(xyz 0 0 0)
 		)

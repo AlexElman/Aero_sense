@@ -784,13 +784,25 @@
         "uuid": "4d06510f-84fa-43e7-942b-130a75a96407"
       }
     ],
-    "used_designators": "C1-94,#PWR1-220,E1,U1-14,FB1-4,J1-11,R1-30,SW1,S1-2,P1,L1,RT1,D1,CR1-2,BT1-2",
+    "used_designators": "C1-92,C105-110,C112,C116,C130-131,C137-140,C142-147,C149-155,#PWR1-220,#PWR335-336,#PWR338-342,#PWR349,#PWR354,#PWR374-377,#PWR394,#PWR396,#PWR403,#PWR409,#PWR414-416,#PWR419,#PWR424-427,#PWR430-433,U1-14,E1,FB1-4,R1-30,R104-108,R116,R122-127,R130-132,J1-11,SW1,S1-2,P1,L1,L101,D1,D101-102,RT1,CR1-2,BT1-2",
     "variants": []
   },
   "sheets": [
     [
       "4d06510f-84fa-43e7-942b-130a75a96407",
       "aero_sense"
+    ],
+    [
+      "ceb249e2-faae-51dc-8c0d-04bb618ded05",
+      "Sensor board (bottom)"
+    ],
+    [
+      "d9186a78-060e-5866-8a0b-dc74650e9a56",
+      "MCU board (middle)"
+    ],
+    [
+      "c9aeb166-7a4a-4a9b-8515-a1c112674919",
+      "Power board (top)"
     ]
   ],
   "text_variables": {},

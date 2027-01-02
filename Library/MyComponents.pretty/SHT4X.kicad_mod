@@ -201,7 +201,7 @@
 		(uuid "8cc2209a-a369-4a6a-a073-e1e936ef5ef0")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/1amel/Downloads/Aero_sense/Library/3dmodels/SHT45-AD1F-R2.step"
+	(model "${KIPRJMOD}/../Library/3dmodels/SHT45-AD1F-R2.step"
 		(offset
 			(xyz 0 0 0)
 		)

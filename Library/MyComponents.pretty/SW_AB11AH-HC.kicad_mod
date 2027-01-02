@@ -388,7 +388,7 @@
 		(uuid "6a8fd4f2-4ea1-4efb-abfa-d8c4817c65fe")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/1amel/Downloads/Aero_sense/Library/3dmodels/AB11AH-HC.stp"
+	(model "${KIPRJMOD}/../Library/3dmodels/AB11AH-HC.stp"
 		(offset
 			(xyz 0 -4.3 3)
 		)

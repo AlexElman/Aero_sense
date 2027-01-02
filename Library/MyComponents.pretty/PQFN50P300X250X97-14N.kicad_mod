@@ -1842,4 +1842,10 @@
       (xy 0.4 0.57)
     ) (layer F.Mask) (width 0.01)
   )
+
+  (model "${KIPRJMOD}/../Library/3dmodels/ICM-42688-P.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
 )

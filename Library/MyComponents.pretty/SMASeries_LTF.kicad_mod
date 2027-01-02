@@ -647,7 +647,7 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "C:/Users/1amel/Downloads/Aero_sense/Library/3dmodels/SMASeries_LTF.step"
+	(model "${KIPRJMOD}/../Library/3dmodels/SMASeries_LTF.step"
 		(offset
 			(xyz 0 0 0)
 		)

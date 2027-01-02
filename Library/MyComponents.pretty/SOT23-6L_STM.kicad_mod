@@ -578,7 +578,7 @@
 		(uuid "29181f58-312d-4d6f-9ec7-c92677604ae1")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/1amel/Downloads/Aero_sense/Library/3dmodels/SOT23-6L_STM.step"
+	(model "${KIPRJMOD}/../Library/3dmodels/SOT23-6L_STM.step"
 		(offset
 			(xyz 0 0 0)
 		)

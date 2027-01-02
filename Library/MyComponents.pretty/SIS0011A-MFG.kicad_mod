@@ -55,4 +55,10 @@
   (pad "12" thru_hole circle (at 0 -1.2) (size 0.499999 0.499999) (drill 0.2032) (layers *.Cu *.Mask))
   (pad "13" thru_hole circle (at 0.0254 0) (size 0.499999 0.499999) (drill 0.2032) (layers *.Cu *.Mask))
   (pad "14" thru_hole circle (at 0 1.2) (size 0.499999 0.499999) (drill 0.2032) (layers *.Cu *.Mask))
+
+  (model "${KIPRJMOD}/../Library/3dmodels/SIS0011A.stp"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
 )
